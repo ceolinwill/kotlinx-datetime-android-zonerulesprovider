@@ -54,3 +54,5 @@ Android apps use the JVM artifact, and its `META-INF/proguard/datetime.pro` has 
 - Android Gradle Plugin 9.5.3 (and its R8), Gradle 9.9.4
 - Android 17 (API 37) emulator, arm64; app targets API 36, minSdk 26
 - macOS, JDK 25
+
+Reported upstream: https://github.com/Kotlin/kotlinx-datetime/issues/700
